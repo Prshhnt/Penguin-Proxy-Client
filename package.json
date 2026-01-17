@@ -1,0 +1,51 @@
+{
+  "name": "penguin-proxy-client",
+  "description": "Penguin Proxy Client - Expose localhost to the world",
+  "version": "0.0.1",
+  "license": "MIT",
+  "homepage": "https://github.com/Prshhnt/Penguin-Proxy-Client#readme",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/Prshhnt/Penguin-Proxy-Client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Prshhnt/Penguin-Proxy-Client/issues"
+  },
+  "author": "Prshhnt",
+  "contributors": [
+    "Prshhnt",
+    "Roman Shtylman <shtylman@gmail.com> (original author)"
+  ],
+  "keywords": [
+    "tunnel",
+    "proxy",
+    "localtunnel",
+    "localhost",
+    "client",
+    "windows",
+    "penguin-proxy",
+    "port-forwarding",
+    "ngrok",
+    "expose"
+  ],
+  "main": "./penguin-proxy.js",
+  "bin": {
+    "pp": "bin/pp.js",
+    "penguin-proxy": "bin/pp.js"
+  },
+  "scripts": {
+    "test": "mocha --reporter list --timeout 60000 -- *.spec.js"
+  },
+  "dependencies": {
+    "axios": "0.21.4",
+    "debug": "4.3.2",
+    "openurl": "1.1.1",
+    "yargs": "17.1.1"
+  },
+  "devDependencies": {
+    "mocha": "~9.1.1"
+  },
+  "engines": {
+    "node": ">=8.3.0"
+  }
+}
